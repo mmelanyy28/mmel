@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del Impostor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="game-title">El Juego del Impostor</h1>
+        
+        <div id="setup-screen">
+            <p>Jugadores: <input type="number" id="num-players" min="3" value="4"></p>
+            <button id="start-btn">Iniciar Juego</button>
+        </div>
+
+        <div id="game-screen" style="display: none;">
+            <p id="player-name">Turno del Jugador 1</p>
+            <button id="view-role-btn">Ver mi rol y palabra</button>
+            <div id="role-display" style="display: none;">
+                <p>Tu rol es: <strong id="role"></strong></p>
+                <p>La palabra es: <strong id="word"></strong></p>
+                <button id="hide-role-btn">Ocultar</button>
+            </div>
+            <button id="next-player-btn" style="display: none;">Siguiente Jugador</button>
+            <button id="start-discussion-btn" style="display: none;">Empezar Discusión/Votación</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
